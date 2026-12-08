@@ -12,7 +12,7 @@
             font-family: Times New Roman, serif;
             font-size: 16px;
         }h1 {
-            font-family: 'Times New Roman', Times, serif, serif;
+            font-family: 'Times New Roman', Times, serif;
 
             font-size: 48px;
 
@@ -22,14 +22,14 @@
         }
 
         h2 {
-            font-family: 'Times New Roman', Times, serif, serif;
+            font-family: 'Times New Roman', Times, serif;
             font-size: 30px;
             font-weight: bold;
        
         }
 
         h3 {
-            font-family: 'Times New Roman', Times, serif, serif;
+            font-family: 'Times New Roman', Times, serif;
             font-size: 24px;
 
         }
@@ -139,11 +139,11 @@
        <input type="text" id="author" placeholder="Author">
        <input type="text" id="date" placeholder="Date">
        <input type="text" id="title" placeholder="Title">
-       <input type="text" id="publication" placeholder="Publication]">
+       <input type="text" id="publication" placeholder="Publication">
        <input type="url" id="url" placeholder="URL">
        <input type="text" id="tagline" placeholder="Tagline">
        <!--single-line input field-->
-       <textarea id="cards" rows="10"
+       <textarea id="card" rows="10"
          placeholder="Card"></textarea>
         <button onclick="generateCard()">Generate Card</button>
         <button onclick="copyCard()">Copy Card</button> 
@@ -165,30 +165,7 @@
     </footer>
 
 <script>
-// Creates a function called showPage.
-// A function is a block of code that performs a task.
-// The parameter "page" tells the function which page to open.
+<script src="script.js"></script>
 
-function showPage(page) {
-
-    // document.getElementById finds an HTML element
-    // using its unique ID.
-
-    // style.display = "none" hides an HTML element.
-
-    document.getElementById("homePage").style.display = "none";
-
-    document.getElementById("searchPage").style.display = "none";
-
-    document.getElementById("cutterPage").style.display = "none";
-
-
-    // style.display = "block" makes an element visible.
-
-    // This displays the page that the user clicked on.
-
-    document.getElementById(page).style.display = "block";
-
-}
-</script> 
 </body>
+</html>
