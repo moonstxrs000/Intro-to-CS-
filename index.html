@@ -1,80 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <title>PF Card Finder</title>
-     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="style.css">
-    <!-- Connects the external CSS file -->
-     <style>
-        body {
-            font-family: Times New Roman, serif;
-            font-size: 16px;
-        }h1 {
-            font-family: 'Times New Roman', Times, serif, serif;
+/* Styles the entire website */
 
-            font-size: 48px;
+body {
+    background-color: #111111;
+    /* Sets the background to black */
 
-            font-weight: bold;
+    color: #E8D5A3;
+    /* Sets the default text color to light gold */
 
-            letter-spacing: 3px;
-        }
+    font-family: Arial, sans-serif;
+    font-size: 16px;
 
-        h2 {
-            font-family: 'Times New Roman', Times, serif, serif;
-            font-size: 30px;
-            font-weight: bold;
-       
-        }
+    margin: 0;
+    /* Removes the default space around the website */
+}
 
-        h3 {
-            font-family: 'Times New Roman', Times, serif, serif;
-            font-size: 24px;
 
-        }
+/* Styles the top section */
 
-        p {
-            font-family: Times New Roman, serif;
-            font-size: 16px;
+header {
+    text-align: center;
+    /* Centers the text */
 
-            line-height: 1.6;
-            /* Controls the spacing between lines of text */
-        }
+    padding: 30px;
+    /* Adds space inside the header */
+}
 
-        button {
-            font-family: Times New Roman, serif;
-            font-size: 16px;
-            font-weight: bold;
-            /* Styles the text inside buttons */
-        }
 
-        input {
-            font-family: Times New Roman, serif;
-            font-size: 18px;
-            /* Styles text inside input fields */
-        }
+/* Styles the main heading */
 
-        textarea {
-            font-family: Times New Roman, serif;
-            font-size: 16px;
-            line-height: 1.5;
-            /* Styles text inside multi-line input fields */
-        }
+h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
 
-        footer {
-            font-family: Times New Roman, serif;
-            font-size: 12px;
-            /* Makes the footer text smaller */
-        }
 
-        footer p {
-            font-size: 12px;
-            /* Overrides the regular paragraph font size */
-        }
+/* Styles secondary headings */
 
-     </style>
-</head>
+h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+
+/* Styles paragraphs */
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* Styles the navigation bar */
+
+nav {
+    text-align: center;
+    padding: 15px;
+    border-bottom: 1px solid #B89B5E;
+}
+
+
+/* Styles all buttons */
+
+button {
+    background-color: #E8D5A3;
+    color: black;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+
+    padding: 15px 25px;
+    margin: 5px;
+
+    border: none;
+
+    border-radius: 30px;
+    /* Makes the corners rounded */
+
+    cursor: pointer;
+    /* Changes the cursor when hovering */
+}
+
+
+/* Changes button color when the mouse hovers */
+
+button:hover {
+    background-color: #B89B5E;
+}
+
+
+/* Styles the main sections */
+
+.page {
+    max-width: 800px;
+    /* Limits the width of each section */
+
+    margin: auto;
+    /* Centers the section horizontally */
+
+    padding: 25px;
+}
+
+
+/* Styles the clickable homepage boxes */
+
+.menu {
+    background-color: #E8D5A3;
+    color: black;
+
+    padding: 30px;
+    margin: 25px 0;
+
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+/* Changes the box color when hovering */
+
+.menu:hover {
+    background-color: #F7EED8;
+}
+
+
+/* Styles the search bar and card cutter fields */
+
+input, textarea {
+    background-color: #F7EED8;
+    color: black;
+
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+
+    width: 100%;
+    padding: 20px;
+    margin: 15px 0;
+
+    border: none;
+    border-radius: 40px;
+
+    box-sizing: border-box;
+    /* Keeps padding inside the specified width */
+}
+
+
+/* Styles multi-line text fields */
+
+textarea {
+    border-radius: 25px;
+    resize: vertical;
+}
+
+
+/* Styles article search results */
+
+.result {
+    background-color: #F7EED8;
+    color: black;
+
+    padding: 25px;
+    margin: 20px 0;
+
+    border-radius: 20px;
+    overflow-wrap: anywhere;
+}
+
+
+/* Styles article links */
+
+a {
+    color: #806020;
+}
+
+
+/* Styles the bottom of the website */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #B89B5E;
+}
+
+footer p {
+    font-size: 12px;
+}
+
 
 <body>
 
