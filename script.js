@@ -1,6 +1,81 @@
 
 // ==================== PAGE NAVIGATION ====================
 
+function showPage(page) {
+
+    // Hides all three pages.
+    document.getElementById("homePage").style.display = "none";
+    document.getElementById("searchPage").style.display = "none";
+    document.getElementById("cutterPage").style.display = "none";
+
+    // Opens the selected page.
+    document.getElementById(page).style.display = "block";
+}
+
+
+// ==================== GENERATE CARD ====================
+
+function generateCard() {
+
+    // Collects information from the input fields.
+
+    let author = document.getElementById("author").value;
+    let date = document.getElementById("date").value;
+    let title = document.getElementById("title").value;
+    let publication = document.getElementById("publication").value;
+    let url = document.getElementById("url").value;
+    let tagline = document.getElementById("tagline").value;
+    let card = document.getElementById("card").value;
+
+    // Combines the information into a formatted card.
+    // \n creates a new line.
+
+    let finished =
+        tagline + "\n\n" +
+        author + " (" + date + "). " +
+        title + ". " +
+        publication + ". " +
+        url + "\n\n" +
+        card;
+
+    // Displays the finished card.
+
+    document.getElementById("finishedCard").value = finished;
+}
+
+
+// ==================== COPY CARD ====================
+
+function copyCard() {
+
+    let card = document.getElementById("finishedCard").value;
+
+    navigator.clipboard.writeText(card).then(function() {
+        alert("Card copied!");
+    }).catch(function() {
+        alert("Please copy the card manually.");
+    });
+}
+
+
+// ==================== CLEAR CARD ====================
+
+function clearCard() {
+
+    // Clears all input fields.
+
+    document.getElementById("author").value = "";
+    document.getElementById("date").value = "";
+    document.getElementById("title").value = "";
+    document.getElementById("publication").value = "";
+    document.getElementById("url").value = "";
+    document.getElementById("tagline").value = "";
+    document.getElementById("card").value = "";
+    document.getElementById("finishedCard").value = "";
+}
+
+// ==================== PAGE NAVIGATION ====================
+
 // This function controls which page is displayed.
 
 function showPage(page) {
