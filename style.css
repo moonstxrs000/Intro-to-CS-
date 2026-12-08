@@ -1,0 +1,269 @@
+
+/* ==================== GENERAL WEBSITE ==================== */
+
+body {
+    background-color: #111111;
+    /* Changes the background to black */
+
+    color: #E8D5A3;
+    /* Changes the text color to light gold */
+
+    font-family: Arial, sans-serif;
+    /* Sets the default font family */
+
+    font-size: 16px;
+    /* Sets the default font size */
+
+    margin: 0;
+    /* Removes space around the outside of the website */
+}
+
+
+/* ==================== HEADER ==================== */
+
+header {
+    text-align: center;
+    /* Centers the header text */
+
+    padding: 30px;
+    /* Adds space inside the header */
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+    /* Adds space between letters */
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    text-align: center;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    /* Controls the space between lines of text */
+}
+
+
+/* ==================== NAVIGATION ==================== */
+
+nav {
+    text-align: center;
+    padding: 15px;
+
+    border-bottom: 1px solid #B89B5E;
+    /* Creates a thin gold line below the navigation */
+}
+
+
+/* ==================== BUTTONS ==================== */
+
+button {
+    background-color: #E8D5A3;
+    color: #111111;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+
+    padding: 15px 25px;
+    /* Adds space inside the button */
+
+    margin: 5px;
+    /* Adds space outside the button */
+
+    border: none;
+    /* Removes the default button border */
+
+    border-radius: 30px;
+    /* Gives the button rounded corners */
+
+    cursor: pointer;
+    /* Changes the mouse cursor to a hand */
+
+    transition: 0.3s;
+    /* Makes color changes smoother */
+}
+
+button:hover {
+    background-color: #B89B5E;
+    /* Changes the color when the mouse hovers over it */
+}
+
+
+/* ==================== PAGE LAYOUT ==================== */
+
+.page {
+    max-width: 800px;
+    /* Prevents the page from becoming too wide */
+
+    margin: auto;
+    /* Centers the page horizontally */
+
+    padding: 25px;
+}
+
+
+/* ==================== HOME PAGE BOXES ==================== */
+
+.menu {
+    background-color: #E8D5A3;
+    color: #111111;
+
+    padding: 30px;
+    margin: 25px 0;
+
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu:hover {
+    background-color: #F7EED8;
+}
+
+
+/* ==================== INPUT FIELDS ==================== */
+
+input, textarea {
+    display: block;
+    /* Places each input on its own line */
+
+    width: 100%;
+    /* Makes each input fill the available width */
+
+    box-sizing: border-box;
+    /* Includes padding when calculating the width */
+
+    background-color: #F7EED8;
+    /* Gives the fields a light champagne gold color */
+
+    color: #111111;
+
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+
+    padding: 18px 25px;
+    margin: 15px 0;
+
+    border: 2px solid transparent;
+    border-radius: 40px;
+    /* Makes the input fields rounded */
+}
+
+
+/* Styles the temporary text inside the input fields */
+
+input::placeholder,
+textarea::placeholder {
+    color: #776A50;
+}
+
+
+/* Changes the border when an input is selected */
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #B89B5E;
+}
+
+
+/* ==================== TEXT AREAS ==================== */
+
+textarea {
+    border-radius: 20px;
+
+    min-height: 150px;
+    /* Sets the minimum height of the text area */
+
+    resize: vertical;
+    /* Allows users to make the text area taller */
+
+    line-height: 1.5;
+}
+
+
+/* ==================== CARD CUTTER ==================== */
+
+#cutterPage {
+    max-width: 650px;
+    /* Keeps the card cutter centered and narrower */
+}
+
+#cutterPage p {
+    text-align: center;
+}
+
+#finishedCard {
+    min-height: 200px;
+    font-size: 16px;
+}
+
+
+/* ==================== SEARCH RESULTS ==================== */
+
+.result {
+    background-color: #F7EED8;
+    color: #111111;
+
+    padding: 25px;
+    margin: 20px 0;
+
+    border-radius: 20px;
+    overflow-wrap: anywhere;
+    /* Prevents long URLs from extending outside the box */
+}
+
+a {
+    color: #806020;
+    /* Changes the color of article links */
+}
+
+
+/* ==================== FOOTER ==================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+
+    border-top: 1px solid #B89B5E;
+}
+
+footer p {
+    font-size: 12px;
+}
+
+
+/* ==================== MOBILE SCREENS ==================== */
+
+@media (max-width: 600px) {
+    /* Applies these settings to smaller screens */
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .page {
+        padding: 15px;
+    }
+
+    button {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+}
+<link rel="stylesheet" href="style.css">
+/* connects to HTMl */
