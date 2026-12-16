@@ -267,3 +267,109 @@ footer p {
 }
 <link rel="stylesheet" href="style.css">
 /* connects to HTMl */
+
+
+/* ==================== HOMEPAGE IMAGE ==================== */
+
+/* A period before a name selects an HTML class. */
+
+.homeImage {
+
+    width: 100%;
+    /* Makes the image fill the available width. */
+
+    height: 250px;
+    /* Sets the height of the image. */
+
+    object-fit: cover;
+    /* Fills the image area without stretching the photo. */
+
+    border-radius: 20px;
+    /* Rounds the corners of the image. */
+
+    border: 1px solid #B89B5E;
+    /* Creates a thin gold border. */
+
+    box-sizing: border-box;
+    /* Includes the border in the total width. */
+
+    margin-bottom: 20px;
+    /* Adds space underneath the image. */
+}
+
+
+/* ==================== INFORMATION BOXES ==================== */
+
+.information {
+
+    background-color: #1C1C1C;
+    /* Creates a slightly lighter black background. */
+
+    color: #E8D5A3;
+    /* Changes the text color to light gold. */
+
+    padding: 25px;
+    /* Adds space inside the box. */
+
+    margin: 25px 0;
+    /* Adds space above and below the box. */
+
+    border: 1px solid #B89B5E;
+    /* Creates a gold outline. */
+
+    border-radius: 20px;
+    /* Rounds the corners of the box. */
+}
+
+
+/* ==================== LISTS ==================== */
+
+/* A comma allows multiple elements to share CSS rules. */
+
+ul, ol {
+
+    font-family: "Times New Roman", Times, serif;
+    /* Sets the font used in both types of lists. */
+
+    font-size: 16px;
+    /* Sets the size of the list text. */
+
+    line-height: 1.8;
+    /* Adds space between lines. */
+
+    padding-left: 25px;
+    /* Indents the list items. */
+}
+
+li {
+
+    margin-bottom: 10px;
+    /* Adds space between individual list items. */
+}
+
+
+/* ==================== RESOURCE LINKS ==================== */
+
+/* Selects links located inside information boxes. */
+
+.information a {
+
+    color: #E8D5A3;
+    /* Makes the links light gold. */
+
+    font-weight: bold;
+    /* Makes the links stand out. */
+
+    text-decoration: underline;
+    /* Underlines the clickable links. */
+}
+
+
+/* :hover applies when the mouse moves over a link. */
+
+.information a:hover {
+
+    color: #FFFFFF;
+    /* Changes the link color to white when hovered over. */
+}
+
