@@ -1,0 +1,26 @@
+
+<!-- SVG creates an image using shapes and text. -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64">
+
+    <!-- Creates a black square with rounded corners. -->
+
+    <rect width="64" height="64" rx="12"
+          fill="#111111"/>
+
+    <!-- Creates a thin gold border. -->
+    <rect x="3" y="3" width="58" height="58"
+          rx="9" stroke="#E8D5A3"
+          stroke-width="2" fill="none"/>
+
+    <!-- Displays the gold PF letters in the center. -->
+
+    <text x="32" y="43"
+          font-family="Times New Roman"
+          font-size="34"
+          font-weight="bold"
+          text-anchor="middle"
+          fill="#E8D5A3">PF</text>
+
+</svg>
